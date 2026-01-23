@@ -117,7 +117,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 100
+  spritePixelsToUnits: 16
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -174,7 +174,7 @@ TextureImporter:
         width: 13
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -196,7 +196,7 @@ TextureImporter:
         width: 13
         height: 19
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -215,10 +215,10 @@ TextureImporter:
         serializedVersion: 2
         x: 234
         y: 24
-        width: 13
+        width: 17
         height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.4538215, y: 0.5000002}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -237,10 +237,10 @@ TextureImporter:
         serializedVersion: 2
         x: 331
         y: 24
-        width: 13
+        width: 18
         height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.38715786, y: 0.50537366}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -259,10 +259,10 @@ TextureImporter:
         serializedVersion: 2
         x: 427
         y: 24
-        width: 13
+        width: 19
         height: 17
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.39969042, y: 0.46620536}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -281,10 +281,10 @@ TextureImporter:
         serializedVersion: 2
         x: 522
         y: 24
-        width: 13
+        width: 19
         height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.37473336, y: 0.4954406}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -303,10 +303,10 @@ TextureImporter:
         serializedVersion: 2
         x: 618
         y: 24
-        width: 13
+        width: 18
         height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.38095093, y: 0.5085038}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -325,10 +325,10 @@ TextureImporter:
         serializedVersion: 2
         x: 713
         y: 24
-        width: 13
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 25
+        height: 19
+      alignment: 9
+      pivot: {x: 0.2862793, y: 0.46825027}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -342,37 +342,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: base_dig_strip13_8
-      rect:
-        serializedVersion: 2
-        x: 726
-        y: 24
-        width: 12
-        height: 19
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ca16a956e353846b0800000000000000
-      internalID: -5311937218374639188
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: base_dig_strip13_9
       rect:
         serializedVersion: 2
         x: 808
         y: 24
-        width: 13
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 26
+        height: 26
+      alignment: 9
+      pivot: {x: 0.2756512, y: 0.3442028}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -386,37 +364,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: base_dig_strip13_10
-      rect:
-        serializedVersion: 2
-        x: 817
-        y: 34
-        width: 17
-        height: 16
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: ffbe47546683b1dc0800000000000000
-      internalID: -3667275459660026881
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: base_dig_strip13_11
       rect:
         serializedVersion: 2
         x: 903
         y: 24
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 21
+        height: 26
+      alignment: 9
+      pivot: {x: 0.32953462, y: 0.3355481}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -430,37 +386,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: base_dig_strip13_12
-      rect:
-        serializedVersion: 2
-        x: 913
-        y: 39
-        width: 11
-        height: 11
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 7fd72f9fc34c53cb0800000000000000
-      internalID: -4884782454642934281
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: base_dig_strip13_13
       rect:
         serializedVersion: 2
         x: 999
         y: 24
-        width: 14
-        height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+        width: 19
+        height: 19
+      alignment: 9
+      pivot: {x: 0.36120605, y: 0.46418262}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -474,37 +408,15 @@ TextureImporter:
       edges: []
       weights: []
     - serializedVersion: 2
-      name: base_dig_strip13_14
-      rect:
-        serializedVersion: 2
-        x: 1012
-        y: 37
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 5ce166e2c39074f10800000000000000
-      internalID: 2253780292603354821
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
       name: base_dig_strip13_15
       rect:
         serializedVersion: 2
         x: 1097
         y: 24
-        width: 13
+        width: 19
         height: 18
-      alignment: 0
-      pivot: {x: 0, y: 0}
+      alignment: 9
+      pivot: {x: 0.35206363, y: 0.4963684}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -526,7 +438,7 @@ TextureImporter:
         width: 13
         height: 18
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -539,143 +451,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: base_dig_strip13_17
-      rect:
-        serializedVersion: 2
-        x: 246
-        y: 25
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: e441d48dbbda5a170800000000000000
-      internalID: 8189142519742534734
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: base_dig_strip13_18
-      rect:
-        serializedVersion: 2
-        x: 344
-        y: 24
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 2f915ef7cfd5cac60800000000000000
-      internalID: 7830737191149312498
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: base_dig_strip13_19
-      rect:
-        serializedVersion: 2
-        x: 440
-        y: 24
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 4d29eefed8255b940800000000000000
-      internalID: 5311242105122624212
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: base_dig_strip13_20
-      rect:
-        serializedVersion: 2
-        x: 535
-        y: 25
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 3f4dcf5b0e4c58550800000000000000
-      internalID: 6162548134531355891
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: base_dig_strip13_21
-      rect:
-        serializedVersion: 2
-        x: 630
-        y: 25
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 1733c3c28e1b4cc20800000000000000
-      internalID: 3225898843836789617
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: base_dig_strip13_22
-      rect:
-        serializedVersion: 2
-        x: 1110
-        y: 29
-        width: 6
-        height: 6
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 79405819a19ec7280800000000000000
-      internalID: -9044097651346963305
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 5233cecb4cbeae04aacaa003c9b7e0e1
     internalID: 0
     vertices: []
     indices: 

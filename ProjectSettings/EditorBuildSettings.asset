@@ -8,6 +8,15 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/SampleScene.unity
     guid: 8c9cfa26abfee488c85f1582747f6a02
+  - enabled: 0
+    path: Assets/Scenes/garden.unity
+    guid: 187b9a29d92f79f4cbc79cb57e678d4c
+  - enabled: 0
+    path: Assets/Bismillah.unity
+    guid: 8552489ba27d1cd43ab26dd4ca81dd83
+  - enabled: 1
+    path: Assets/garden.unity
+    guid: ae3ae6373f7ea06489edd5e4596a3a94
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0
